@@ -218,6 +218,8 @@
   }
   body {
     @apply bg-background text-foreground;
+    @apply max-w-[1920px];
+    @apply justify-self-center;
   }
 
   /* Typography base styles */
@@ -243,6 +245,8 @@
   p {
     @apply text-base leading-relaxed;
   }
+
+
 
   /* Focus styles */
   :focus-visible {

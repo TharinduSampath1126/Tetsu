@@ -1,10 +1,17 @@
 import React from 'react'
+import NavItem from "../../../components/navbar/navItem.tsx";
+import heroBg from "../../../assets/Gif -home.png"
 
 const hero = () => {
   return (
-    <div>
-      
-    </div>
+
+    <section className="w-full h-screen bg-cover "
+      style={{ backgroundImage: `url(${heroBg})` }}>
+    
+      <NavItem/>
+    
+
+    </section>
   )
 }
 

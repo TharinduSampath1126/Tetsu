@@ -17,7 +17,7 @@ const navItem = () => {
 
   return (
     
-        <nav className="w-full  py-3 px-6 flex items-center justify-between shadow-md gap-[204px]">
+        <nav className="w-[1802px]  py-3 ml-[76px] mr-[42px] flex items-center justify-between shadow-md ">
       {/* Left Logo */}
       <div className="flex items-center">
         <img
@@ -28,7 +28,7 @@ const navItem = () => {
       </div>
 
       {/* Center Nav Links */}
-      <ul className="flex space-x-6 text-white font-medium">
+      <ul className=" space-x-6 text-white font-medium hidden lg:flex">
         {navLinks.map((link) => (
           <li
             key={link.id}
@@ -45,7 +45,7 @@ const navItem = () => {
       </ul>
 
       {/* Right Social Icons */}
-      <div className="flex space-x-3">
+      <div className=" space-x-3 hidden lg:flex">
         <a
           href="#"
           className="p-2 border-2 border-white rounded-lg hover:bg-white hover:text-red-600 transition"
@@ -58,7 +58,16 @@ const navItem = () => {
         >
           <X size={18} />
         </a>
+        <a
+          href="#"
+          className="p-2 border-2 border-white rounded-lg hover:bg-white hover:text-red-600 transition"
+        >
+          <X size={18} />
+        </a>
       </div>
+
+
+
     </nav>
         // <div className='border w-[1802px] h-[100px]'>
         //     <div>
