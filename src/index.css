@@ -1,6 +1,9 @@
 @import 'tailwindcss';
 @import 'tw-animate-css';
 
+@import '@fontsource/irish-grover';
+
+
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
@@ -141,6 +144,9 @@
   --spacing-72: 18rem; /* 288px */
   --spacing-80: 20rem; /* 320px */
   --spacing-96: 24rem; /* 384px */
+
+  --font-irish: 'Irish Grover', cursive;
+  --font-blaster: 'Blaster', sans-serif;
 }
 
 :root {
@@ -218,8 +224,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    @apply max-w-[1920px];
-    @apply justify-self-center;
+    
   }
 
   /* Typography base styles */
@@ -252,4 +257,30 @@
   :focus-visible {
     @apply outline-ring outline-2 outline-offset-2;
   }
+
+  /* src/index.css */
+
+@font-face {
+  font-family: 'blaster';
+  src: url('../src/assets/fonts/BlasterFont-Demo.otf') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@tailwind utilities;
+
+/* Define a CSS custom property for the font */
+@theme {
+  --font-blaster: 'blaster', sans-serif;
+}
+
+/* Create a utility class for Tailwind */
+@layer utilities {
+  .font-blaster {
+    font-family: var(--font-blaster);
+  }
+}
+
 }

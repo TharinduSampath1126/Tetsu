@@ -1,88 +1,86 @@
 import React, { useState } from 'react'
 import favicon from "../../assets/favicon.png";
-import { Home, Info, Book, Map, Coins, Send, X } from "lucide-react";
+import nav1 from "../../assets/nav1.png";
+import nav2 from "../../assets/nav2.png";
+import nav3 from "../../assets/nav3.png";
+import vector from "../../assets/Vector.png";
+import {  Send, X } from "lucide-react";
 
 
-const navItem = () => {
+const navItem: React.FC = () => {
 
     const [active, setActive] = useState("Home");
+    const [isOpen, setIsOpen] = useState(false);
 
-  const navLinks = [
-    { id: "Home", label: "Home" },
-    { id: "AboutUs", label: "About Us" },
-    { id: "Story", label: "Story" },
-    { id: "RoadMap", label: "Road Map" },
-    { id: "Tokenomics", label: "Tokenomics" },
-  ];
+      const navLinks = [
+        { id: "Home", label: "Home" },
+        { id: "About Us", label: "About Us" },
+        { id: "Story", label: "Story" },
+        { id: "Road Map", label: "Road Map" },
+        { id: "Tokenomics", label: "Tokenomics" },
+      ];
 
-  return (
-    
-        <nav className="w-[1802px]  py-3 ml-[76px] mr-[42px] flex items-center justify-between shadow-md ">
-      {/* Left Logo */}
-      <div className="flex items-center">
-        <img
-          src={favicon} // replace with your image path
-          alt="Logo"
-          className="w-12 h-12 rounded-full border-2 border-white"
-        />
-      </div>
+      const navIcons = [
+        {
+          img : <img src={nav1} alt="nav1" />,
+          bgcolor : "bg-white",
+        },
+        {
+          img : <img src={nav2} alt="nav1" />,
+          bgcolor : "bg-white",
+        },
+        {
+          img : <img src={nav3} alt="nav1" />,
+          bgcolor : "bg-white",
+        }
+      ]
 
-      {/* Center Nav Links */}
-      <ul className=" space-x-6 text-white font-medium hidden lg:flex">
-        {navLinks.map((link) => (
-          <li
-            key={link.id}
-            className={`cursor-pointer px-4 py-1 rounded-full transition-all duration-300 ${
-              active === link.label
-                ? "bg-white text-black font-semibold"
-                : "hover:text-gray-200"
-            }`}
-            onClick={() => setActive(link.label)}
-          >
-            {link.label}
-          </li>
-        ))}
-      </ul>
+      return (
+        
+        <nav className=" max-w-[1920px] h-[] px-[17px] lg:py-10 lg:px-10 2xl:pl-[76px] 2xl:pr-[42px] 2xl:py-[34px] py-[13px]  flex flex-cols-3 justify-between  bg-black xl:bg-transparent " style={{ fontFamily: 'var(--font-irish)' }}>
+          
+          <div className=' 2xl:w-[100px] 2xl:h-[100px] lg:w-[60px] lg:h-[60px] md:w-[60px] md:h-[60px] w-[40px] h-[40px]'>
+            <img src={favicon} alt="" />
+          </div>
+          
 
-      {/* Right Social Icons */}
-      <div className=" space-x-3 hidden lg:flex">
-        <a
-          href="#"
-          className="p-2 border-2 border-white rounded-lg hover:bg-white hover:text-red-600 transition"
-        >
-          <Send size={18} />
-        </a>
-        <a
-          href="#"
-          className="p-2 border-2 border-white rounded-lg hover:bg-white hover:text-red-600 transition"
-        >
-          <X size={18} />
-        </a>
-        <a
-          href="#"
-          className="p-2 border-2 border-white rounded-lg hover:bg-white hover:text-red-600 transition"
-        >
-          <X size={18} />
-        </a>
-      </div>
+          <div className='  gap-[63.37px] hidden xl:flex 2xl:flex '>
+            {navLinks.map((navLink, index) => (
+              <div key={index} className='content-center '>
+                  <button className={`font-normal text-[28px]  ${
+                    active === navLink.id
+                    ? "bg-white  text-black font-normal px-[37px] text-[50px] rounded-[50.11px]"
+                    : "hover:text-gray-200 text-white"
+                  }`} 
+                  onClick={() => setActive(navLink.id)}>
+                    {navLink.id}
+                  </button>
+              </div>
+            ))} 
+          </div>
 
 
+          <div className=' content-center'>
+            <div className='hidden  xl:flex  gap-[16px] '>
+              {navIcons.map((navIcon, index) => (
+                <div key={index} className={`${navIcon.bgcolor} border-[#1E1E1E] border-[2.9px] shadow-[0px_6.96px_1.65px_0px_#1E1E1E] rounded-[16px]`}>
+                    {navIcon.img}
+                </div>
+              ))}
+            </div>
 
-    </nav>
-        // <div className='border w-[1802px] h-[100px]'>
-        //     <div>
-        //         <img src={favicon} alt="" />
-        //     </div>
+            <button 
+              onClick={() => setIsOpen(!isOpen)}
+              className='xl:hidden mr-[10px]'>
+                  {isOpen ? <img src={vector}/> : <img src={vector}/>} 
+            </button>
+          </div>
 
-        //     <div>
+          
 
-        //     </div>
-
-        //     <div>
-
-        //     </div>
-
-        // </div>
+        </nav>
+        
+        
     
   )
 }

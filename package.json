@@ -21,6 +21,7 @@
     "validate:fix": "yarn format:write && yarn lint:fix && yarn build:check"
   },
   "dependencies": {
+    "@fontsource/irish-grover": "^5.2.7",
     "@radix-ui/react-slot": "^1.2.3",
     "@tailwindcss/vite": "^4.1.1",
     "class-variance-authority": "^0.7.1",

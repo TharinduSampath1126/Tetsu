@@ -673,6 +673,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@fontsource/irish-grover@npm:^5.2.7":
+  version: 5.2.7
+  resolution: "@fontsource/irish-grover@npm:5.2.7"
+  checksum: 10c0/d8b968e96d9882a5e8184f64b0897d8f2695394d50cc4a2100c47a7b71dbe175805374760aabb049ed7bed2b51ad23768e947915eccdeb80b4921bcb78147c2e
+  languageName: node
+  linkType: hard
+
 "@humanfs/core@npm:^0.19.1":
   version: 0.19.1
   resolution: "@humanfs/core@npm:0.19.1"
@@ -3720,6 +3727,7 @@ __metadata:
     "@commitlint/cli": "npm:^19.8.0"
     "@commitlint/config-conventional": "npm:^19.8.0"
     "@eslint/js": "npm:^9.21.0"
+    "@fontsource/irish-grover": "npm:^5.2.7"
     "@radix-ui/react-slot": "npm:^1.2.3"
     "@tailwindcss/vite": "npm:^4.1.1"
     "@types/node": "npm:^22.15.30"
