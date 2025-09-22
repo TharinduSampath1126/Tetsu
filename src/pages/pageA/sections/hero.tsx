@@ -4,16 +4,18 @@ import heroBg from "../../../assets/Gif -home.png";
 import BuyNow from "../../../assets/BuyNow.png";
 import heroimg from "../../../assets/heroimg.png";
 
+
+
+
 const Hero = () => {
   return (
 
     <section
-      className="relative  z-0 w-full 2xl:min-h-screen overflow-hidden overflow-y-scroll bg-linear-to-b from-[#EE1010] via-[#761D1D] via-34% to-white"
+      className="relative  z-0 w-full 2xl:min-h-screen overflow-x-hidden overflow-y-hidden bg-linear-to-b from-[#EE1010] via-[#761D1D] via-34% to-white"
       style={{  backgroundImage: `linear-gradient(to bottom, rgba(238, 16, 16, 1), rgba(118, 29, 29, 0.34)), `, fontFamily: 'var(--font-irish)'}}
     >
-      
-      
-      <div className=" z-10 w-full bg-fixed 2xl:min-h-screen 2xl:h-[1000px] h-[900px]" style={{backgroundImage : `url(${heroBg})`}}>
+        
+      <div className=" z-10 w-full  2xl:min-h-screen 2xl:h-[1000px] h-[900px]" style={{backgroundImage : `url(${heroBg})`}}>
 
         <div className=" z-20 w-full h-[1000px]">
 
@@ -31,10 +33,12 @@ const Hero = () => {
   
                     <div className="flex relative 2xl:pt-0  pt-80">
                       <img src={heroimg} alt="" className=" 2xl:w-full 2xl:h-auto w-[333px] h-auto  pt-[185px] 2xl:ml-150 justify-center "/>
-                      <p className="absolute font-inter 2xl:right-[-170px] left-[-30px] 2xl:top-[80px]    font-extrabold  2xl:text-[229px] lg:text-[150px] text-[83.5px] leading-[100%] tracking-[30px] text-[#000000]/70 pt-[175px] [writing-mode:vertical-rl]">侍強さ</p>
+                      <p className="absolute font-inter 2xl:right-[-170px] left-[-30px] 2xl:top-[80px]    font-extrabold  2xl:text-[229px] lg:text-[83.5px] text-[83.5px] leading-[100%] tracking-[30px] text-[#000000]/70 pt-[175px] [writing-mode:vertical-rl]">侍強さ</p>
                     </div>
 
           </div>
+
+          
 
         </div>
 

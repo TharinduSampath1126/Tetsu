@@ -37,7 +37,7 @@ const navItem: React.FC = () => {
 
       return (
         
-        <nav className=" max-w-[1920px] h-[] px-[17px] md:px-[17px] lg:pt-10 lg:px-0 2xl:pl-[] 2xl:pr-[] 2xl:pt-[34px] pt-[13px]  flex flex-cols-3 justify-between  bg-black xl:bg-transparent " style={{ fontFamily: 'var(--font-irish)' }}>
+        <nav className=" max-w-[1920px] h-[] px-[17px] md:px-[17px] lg:pt-10 lg:px-0 2xl:pl-[] 2xl:pr-[] 2xl:pt-[34px] pt-[13px]  flex flex-cols-3 justify-between  bg-black xl:bg-transparent  " style={{ fontFamily: 'var(--font-irish)' }}>
           
           <div className=' 2xl:w-[100px] 2xl:h-[100px] lg:w-[60px] lg:h-[60px] md:w-[60px] md:h-[60px] w-[40px] h-[40px]'>
             <img src={favicon} alt="" />
